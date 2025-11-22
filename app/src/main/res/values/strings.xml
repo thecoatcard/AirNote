@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirNote</string>
+    <string name="home_screen">Notes</string>
+    <string name="new_note">New Note</string>
+    <string name="no_created_notes">No created notes.</string>
+    <string name="no_found_notes">No notes found.</string>
+    <string name="created_time">Created Time</string>
+    <string name="grid_view">Grid view</string>
+    <string name="column_view">Column view</string>
+    <string name="words">Words</string>
+    <string name="characters">Characters</string>
+    <string name="name">Name</string>
+    <string name="description">Description</string>
+    <string name="select_all">Select all</string>
+    <string name="delete">Delete</string>
+    <string name="information">Information</string>
+    <string name="search">Search</string>
+    <string name="screen_settings">Settings</string>
+    <string name="display">Display</string>
+    <string name="system_theme">System Theme</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="dynamic_colors">Dynamic Colors</string>
+    <string name="amoled_colors">Amoled Colors</string>
+    <string name="database">Database</string>
+    <string name="backup">Backup</string>
+    <string name="not_supported">Not supported yet</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="latest_release">Latest Release</string>
+    <string name="start_project">Star Project</string>
+    <string name="donate_me">Donate Me :)</string>
+    <string name="restore">Restore</string>
+    <string name="notes">Notes</string>
+    <string name="support">Support</string>
+    <string name="color_styles"><![CDATA[Colors & Styles]]></string>
+    <string name="language">Language</string>
+    <string name="markdown">Markdown</string>
+    <string name="tools">Tools</string>
+    <string name="history">History</string>
+    <string name="widgets">Widgets</string>
+    <string name="description_color_styles">Themes • Size • Font</string>
+    <string name="cloud">Cloud</string>
+    <string name="description_language">Font • Language</string>
+    <string name="description_cloud">NextCloud • Local • Encryption</string>
+    <string name="description_about">Version • Developers • License</string>
+    <string name="description_widgets">Widgets • Markdown</string>
+    <string name="description_history">History • Revert</string>
+    <string name="description_tools">Created • Delete All</string>
+    <string name="description_markdown">Support • Images</string>
+    <string name="support_description">Show your love</string>
+    <string name="select_font">Font</string>
+    <string name="radius">Radius</string>
+    <string name="select_radius">Select Radius</string>
+    <string name="minimalistic_mode">Minimalistic Mode</string>
+    <string name="extreme_amoled_mode">Extreme Amoled Colors</string>
+    <string name="privacy">Privacy</string>
+    <string name="screen_protection">Screen Protection</string>
+    <string name="images_supprot">Images Support</string>
+    <string name="unstable_feature">Unstable</string>
+    <string name="cryptocurrency">Cryptocurrency</string>
+    <string name="system_theme_description">Adapts app theme based on system settings</string>
+    <string name="dark_theme_description">Toggle between dark and light color schemes</string>
+    <string name="dynamic_colors_description">Adjusts colors to match your wallpaper</string>
+    <string name="amoled_colors_description">Use black color for background</string>
+    <string name="extreme_amoled_mode_description">Extreme Battery optimization</string>
+    <string name="radius_description">Customize border radius</string>
+    <string name="view_style_description">Select view style</string>
+    <string name="minimalistic_mode_description">Remove top buttons from edit screen</string>
+    <string name="backup_description">Store all notes to file</string>
+    <string name="restore_description">Restore notes from backup file</string>
+    <string name="markdown_description">Enable markdown in notes</string>
+    <string name="screen_protection_description">Hide screen in recents and disable screenshots</string>
+    <string name="build_type">Build Type</string>
+    <string name="source_code">Source Code</string>
+    <string name="support_list">Supporters List</string>
+    <string name="email">Email</string>
+    <string name="discord">Discord</string>
+    <string name="feature">Bug Report and More</string>
+    <string name="pinned">Pinned</string>
+    <string name="others">Others</string>
+    <string name="copy">Copy</string>
+    <string name="encrypt_databse">Encrypt Database</string>
+    <string name="encrypt_databse_description">Encrypt database during backup</string>
+    <string name="password_prompt">Enter password</string>
+    <string name="invalid_input">Invalid input</string>
+    <string name="sort_ascending">Sort Ascending</string>
+    <string name="sort_descending">Sort Descending</string>
+    <string name="sort_description">Sort notes by their creation time</string>
+    <string name="select_note">Select Note</string>
+    <string name="unsuported_image_size">Unsupported Image Size (15mb max)</string>
+    <string name="vault">Vault</string>
+    <string name="vault_description">Enable encrypted notes vault</string>
+    <string name="password_continue">continue</string>
+    <string name="language_description">Change the app language</string>
+    <string name="system_language">System Language</string>
+    <string name="Behavior">Behavior</string>
+    <string name="always_edit">Prioritize Editing Mode</string>
+    <string name="always_edit_description">Enter edit mode on existing notes</string>
+    <string name="invalid_password">Invalid Password</string>
+    <string name="donators">Donate</string>
+    <string name="translators">Translation</string>
+    <string name="contributors">Contribution</string>
+    <string name="gallery_sync_description">Deletes images from app storage when they are removed from the gallery</string>
+    <string name="gallery_sync">Gallery Sync</string>
+    <string name="show_only_title">Show only title</string>
+    <string name="show_only_title_description">Show only the title in preview</string>
+    <string name="terms_acceptance_title">1. Acceptance of Terms</string>
+    <string name="terms_acceptance_body">By pressing "Agree" and using Easy Notes, you accept these Terms of Service. If you do not agree, do not use the application.</string>
+    <string name="terms_license_title">2. License</string>
+    <string name="terms_license_body">AirNote is distributed under the **GNU General Public License (GPL) version 3**. This means:\n\n- You are free to use, modify, and share the application.\n- If you distribute the application or any modified versions, you must also distribute the source code and retain the GPL license.</string>
+    <string name="terms_use_title">3. Use of the Application</string>
+    <string name="terms_use_body">You agree to use AirNote only for lawful purposes and in accordance with these Terms. You must **not**:\n\n- _Use the app for any unlawful purpose_\n- _Violate the rights of others_\n- _Disrupt the functionality or security of the app_</string>
+    <string name="terms_intellectual_property_title">4. Intellectual Property</string>
+    <string name="terms_intellectual_property_body">All intellectual property rights in AirNote are owned by us or our licensors. Your use of the app does not grant you ownership of any intellectual property rights.</string>
+    <string name="terms_disclaimer_title">5. Disclaimer of Warranties</string>
+    <string name="terms_disclaimer_body">Easy Notes is provided "as is," without any warranties. We do not guarantee that the app will be free from errors, secure, or uninterrupted.</string>
+    <string name="terms_liability_title">6. Limitation of Liability</string>
+    <string name="terms_liability_body">We are not liable for any damages resulting from your use of AirNote, including indirect, incidental, or consequential damages.</string>
+    <string name="terms_termination_title">7. Termination</string>
+    <string name="terms_termination_body">We may terminate or suspend your access to AirNote if you breach these Terms. Upon termination, your right to use the app will end immediately.</string>
+    <string name="terms_changes_title">8. Changes to Terms</string>
+    <string name="terms_changes_body">We may update these Terms of Service from time to time. Your continued use of AirNote (Easy Notes) after any changes constitutes acceptance of the revised terms.</string>
+    <string name="terms_contact_title">9. Contact Us</string>
+    <string name="terms_contact_body">For any questions about these Terms of Service or AirNote, please contact us at</string>
+    <string name="terms_privacy_title">10. Privacy Policy</string>
+    <string name="terms_privacy_body">AirNote does not collect any personal data. For more information, please refer to our Privacy Policy available at</string>
+    <string name="terms_effective_date">Effective Date</string>
+    <string name="agree">Agree</string>
+    <string name="terms_of_service">Terms of service</string>
+    <string name="file_import_title">Import</string>
+    <string name="file_import_description">Import other text files as notes</string>
+    <string name="monospace_font_description">Use monospace font while editing note</string>
+    <string name="monospace_font">Monospace font</string>
+    <string name="alert_text"> Are you sure you want to delete the selected notes</string>
+    <string name="yes"> Yes</string>
+    <string name="cancel">Cancel</string>
+    <string name="app_lock">App lock (Experimental)</string>
+    <string name="app_lock_description">Lock app using password</string>
+    <string name="setup_password">Setup passcode</string>
+    <string name="enter_password">Enter Passcode</string>
+    <string name="pin">Pin (6 numbers)</string>
+    <string name="passcode">Passcode</string>
+    <string name="fingerprint">Fingerprint (Experimental)</string>
+    <string name="fingerprint_name">Authentication required</string>
+    <string name="locked">is Locked</string>
+    <string name="uid">UID</string>
+    <string name="authorize_fingerprint">Ask for fingerprint on start</string>
+    <string name="authorize_passcode">Ask for passcode on start</string>
+    <string name="pattern">Pattern</string>
+    <string name="authorize_pattern">Ask for pattern on start</string>
+    <string name="setup_pattern">Settup pattern</string>
+    <string name="lock_pattern">Enter pattern</string>
+    <string name="lock_on_resume">Lock Immediately</string>
+    <string name="lock_on_resume_description">Lock instantly when app is resumed</string>
+    <string name="disable_swipe_edit">Disable swipe</string>
+    <string name="disable_swipe_edit_description">"Disable swiping to preview in edit mode "</string>
+    <string name="make_search_bar_longer">Scale Search Bar Width</string>
+    <string name="make_search_bar_longer_description">Make search bar match width of notes</string>
+    <string name="font_size">Font Size</string>
+    <string name="font_size_description">Change the size of text in notes</string>
+    <string name="font_size_value">Font Size: %1$d</string>
+    <string name="font_size_preview_title">Preview</string>
+    <string name="font_size_preview_text">This is how your notes will look with the selected font size.</string>
+    <string name="developer" translatable="false">Developer | M. Burak Özcan</string>
+    <string name="info_dev">Babel Software founder and Android developer</string>
+    <string name="add_new_folder"> Add new folder</string>
+    <string name="folder_name">Folder name</string>
+    <string name="folder_color">Folder color</string>
+    <string name="add">Add</string>
+    <string name="move_to_folder">Move to Folder</string>
+    <string name="no_folders_available">No folder available</string>
+    <string name="delete_folder">Delete folder</string>
+    <string name="delete_folder_confirmation">Are you sure you want to delete the ‘%1$s’ folder? The notes in it will be moved to the ‘All Notes’ section.</string>
+    <string name="edit_folder">Edit folder</string>
+    <string name="save">Save</string>
+    <string name="folder_tag">Folder tag</string>
+    <string name="description_folder_tag">It shows the label of the folder to which the notes belong.</string>
+    <string name="airnote_ai">Kai</string>
+    <string name="airnote_ai_description">Configure AI • API settings</string>
+    <string name="use_airnote_api">Use AirNote API</string>
+    <string name="use_airnote_api_description">Use AI features with the app\'s built-in API (Recommended)</string>
+    <string name="your_api_key">You API key (BETA)</string>
+    <string name="check">Check</string>
+    <string name="model_to_use">AI Models (BETA)</string>
+    <string name="model_choice">Model Choice (BETA)</string>
+    <string name="ai_suggestion">AI\'s Suggestion</string>
+    <string name="close">Close</string>
+    <string name="all_notes">All Notes</string>
+    <string name="ai_button_texts">Ask, chat, find with AI...</string>
+    <string name="api_key_guide_title">How to Get Your Own API Key?</string>
+    <string name="api_key_guide_intro">From Google AI Studio, you can generate a personal API key with a generous free usage limit. This key belongs only to you and you have full control.</string>
+    <string name="api_key_guide_step_1">1. Go to the Google AI Studio website by clicking the button below.</string>
+    <string name="api_key_guide_step_2">2. Sign in with your Google account.</string>
+    <string name="api_key_guide_step_3">3. On the screen that opens, click the \"Create API key\" button.</string>
+    <string name="api_key_guide_step_4">4. You may be asked to create a new project, follow the steps to create it.</string>
+    <string name="api_key_guide_step_5">5. Copy the generated long character string.</string>
+    <string name="api_key_guide_step_6">6. Paste the copied key into the text box below and press the \“Check\” button.</string>
+    <string name="api_key_guide_button">Go to Google AI Studio</string>
+    <string name="error_api_key_blank">Please enter an API key first.</string>
+    <string name="api_key_validation_success">API key valid and successfully registered! ✅</string>
+    <string name="api_key_validation_failure">Invalid API key. Please check and try again.</string>
+    <string name="ask_ai">Ask a question</string>
+    <string name="make_note">Make a note about a topic</string>
+    <string name="generate_ideas">Generate ideas</string>
+    <string name="generate_ideas_prompt">Give me 5 interesting ideas on a random topic</string>
+    <string name="newversion">New Version</string>
+    <string name="update">Update</string>
+    <string name="update_available_description">New update available!</string>
+    <string name="update_app">Update App</string>
+    <string name="changelog_fetch_error">Change log could not be retrieved.</string>
+    <string name="changelog_fetch_error_with_message">Failed to receive changelog: %1$s</string>
+    <string name="update_card_checking_for_updates">Checking for updates...</string>
+    <string name="update_card_update_available_icon_description">Update Available</string>
+    <string name="update_card_new_version_available">New Version Available!</string>
+    <string name="update_card_version_ready_to_download">Version %1$s is available for download.</string>
+    <string name="update_card_download_now">Update Now</string>
+    <string name="update_card_download_icon_description">Download</string>
+    <string name="update_card_downloading">Downloading... %1$d%</string>
+    <string name="update_card_install">İnstall</string>
+    <string name="update_card_install_icon_description">İnstall</string>
+    <string name="update_card_update_failed">Update Failed</string>
+    <string name="update_card_error_icon_description">Error</string>
+    <string name="update_card_try_again">Try Again</string>
+    <string name="update_card_try_again_icon_description">Try Again</string>
+    <string name="update_card_app_up_to_date">Your App is Up to Date</string>
+    <string name="update_card_up_to_date_icon_description">Updated</string>
+    <string name="update_card_install_permission_needed">The update requires permission to install from unknown sources.</string>
+    <string name="update_card_download_link_not_found">Download link not found.</string>
+    <string name="update_card_release_notes_title">Innovations</string>
+    <string name="save_note">Save Note</string>
+    <string name="regenerate_note">Re-Generate</string>
+    <string name="error_message_image_analysis_failed">An error occurred during image analysis.</string>
+    <string name="about_update_news">What\'s New</string>
+    <string name="about_latest_changes">Latest changes</string>
+    <string name="edit">Edit</string>
+    <string name="preview">Preview</string>
+    <string name="search_folders">Search Folders...</string>
+    <string name="new_folder">New Folder</string>
+    <string name="choose_icon">Choose Icon</string>
+    <string name="hide">Hide</string>
+    <string name="whats_new">What\'s New?</string>
+    <string name="ready_to_setup">Ready to Setup!</string>
+    <string name="using_latest_features">Great! You\'re using the latest features.</string>
+    <string name="whats_new_this_version">What\'s New in This Version!</string>
+    <string name="translate">Translate</string>
+    <string name="original_text">Original language</string>
+    <string name="translation_failed">Translation failed</string>
+    <string name="gemini_api_key">Gemini API Key</string>
+    <string name="save_and_check">Save And Check</string>
+    <string name="successfully_verified">Successfully verified and recorded!</string>
+    <string name="open_last_folder">Last Folder (BETA)</string>
+    <string name="open_last_folder_description">When the application opens, it displays the last folder viewed</string>
+    <string name="change">Change</string>
+    <string name="offline_translation_models">Translation Modules</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="not_downloaded">Not Downloaded</string>
+    <string name="download">Download</string>
+    <string name="no_downloaded_languages">No available translation language! Please download a language model from Settings > Kai menu</string>
+    <string name="translate_all_note">Translate All Note</string>
+    <string name="api_key_icon_cd">API Key Icon</string>
+    <string name="successfully_verified_icon_cd">Successfully Verified Icon</string>
+    <string name="delete_language_model_title">%1s Delete?</string>
+    <string name="delete_language_model_body">Are you sure you want to remove this language model from your device?</string>
+    <string name="delete_language_model_cd">%1s delete the language model</string>
+    <string name="error_generic">Error</string>
+    <string name="lang_models_fetch_error">The list of downloaded language models could not be retrieved.</string>
+    <string name="lang_model_download_success">%1s downloaded</string>
+    <string name="lang_model_download_failure">%1s could not be downloaded</string>
+    <string name="lang_model_delete_success">%1s deleted</string>
+    <string name="lang_model_delete_failure">%1s could not be deleted</string>
+    <string name="detabase_restore_error">Error while restoring the database: incorrect password!</string>
+    <string name="file_import_success">All files were successfully imported!</string>
+    <string name="file_import_error">An error occurred while importing files.</string>
+    <string name="file_import_partial_error">An error occurred while importing some files.</string>
+    <string name="ai_error_no_text_selected">Please select the text you want to work on!</string>
+    <string name="error_unknown">An unknown error occurred!</string>
+    <string name="error_unexpected_with_message">An unexpected error occurred: %1s</string>
+    <string name="ai_error_no_tasks_for_todo">First, briefly describe what you need to do during the day.</string>
+    <string name="error_fetching_downloaded_models">Downloaded language models could not be retrieved: %1s</string>
+    <string name="error_translation_failed">Translation failed: %1s</string>
+    <string name="ai_error_select_text_to_translate">Please select the text you want to translate!</string>
+    <string name="welcome_to_airnote_dex">Welcome to AirNote DeX</string>
+    <string name="airnote_dex_description">A better note-taking experience on larger screens!</string>
+    <string name="folders">Folders</string>
+    <string name="search_notes">Search in notes...</string>
+    <string name="title_dex">Title...</string>
+    <string name="write_your_note_here">Write your note here...</string>
+    <string name="dex_create_new_note">Create New Note</string>
+    <string name="dex_start">Start!</string>
+    <string name="dex_note_preview">To view or edit, select a note from the list on the left.</string>
+    <string name="dex_version">DeX Version</string>
+    <string name="ai_version">AI Service Version</string>
+    <string name="draft_topic_placeholder" translatable="false">Draft Topic Placeholder</string>
+    <string name="ask_airnote_ai" translatable="false">Ask AirNote Kai...</string>
+    <string name="new_chat">New Chat</string>
+    <string name="no_chat_history">No Chat History...</string>
+    <string name="delete_chat">Delete Chat?</string>
+    <string name="delete_chat_description">Are you sure you want to delete this chat? This action cannot be undone!</string>
+    <string name="ai_mode_note_assistant">Note Assistant</string>
+    <string name="ai_mode_creative_mind">Creative Mind</string>
+    <string name="ai_mode_academic_research">Academic Research</string>
+    <string name="ai_mode_professional_strategy">Professional Strategy</string>
+    <string name="ai_greeting_message">Hello!</string>
+    <string name="dex_mode" translatable="false">AirNote DeX (BETA)</string>
+    <string name="dex_mode_description" translatable="false">UI • DeX AI</string>
+    <string name="dex_mode_uı">DeX Mode UI</string>
+    <string name="dex_mode_uı_description">Use the desktop interface in landscape mode on large screens</string>
+    <string name="dex_ai_features">DeX AI Features</string>
+    <string name="dex_ai_features_description">Use your AI assistant and its features in desktop mode</string>
+    <string name="ai_think">Think</string>
+    <string name="ai_search">Search</string>
+    <string name="unleash_your_curiosity">Unleash Your Curiosity!</string>
+    <string name="ask_ai_topic">What topic piques your curiosity?</string>
+    <string name="send">Send</string>
+    <string name="create">Create</string>
+    <string name="example_question">E.g.: Introduction to Quantum Physics</string>
+    <string name="sample_question_request">What topic would you like to create a note about? Briefly describe the topic.</string>
+    <string name="new_ai_note_draft">A New AI Note Draft</string>
+    <string name="ask_a_question_title">Unleash Your Curiosity</string>
+    <string name="ask_a_question">What would you like to ask AirNote AI?</string>
+    <string name="ai_disclaimer_text">AirNote Kai may make mistakes.</string>
+    <string name="ai_disclaimer_link_text"> More information</string>
+    <string name="ai_disclaimer_link_url" translatable="false">https://github.com/RRechz/airnote-ai</string>
+    <string name="not_set">Not set</string>
+    <string name="image_being_analyzed">Image being analyzed...</string>
+    <string name="back">Back</string>
+    <string name="dream_journal">Dream Journal</string>
+    <string name="dream_journal_new_note">New Dream Note</string>
+    <string name="emotional_analysis">Emotional Analysis</string>
+    <string name="explain_symbols">Explain the Symbols</string>
+    <string name="interpret_my_dream">Interpret My Dream</string>
+    <string name="dream_journal_ai_title">AirNote Kai - Dream Edition</string>
+    <string name="dream_not_found">Your dream could not be found! Please describe your dream.</string>
+    <string name="instagram">Official | @AirNoteApp</string>
+
+    <!-- Ai Prompt Analyze -->
+    <string name="analyze_create_note">create a note or create note</string>
+    <string name="analyze_analyze">analyze or analyze the text or analysis</string>
+    <string name="analyze_take_notes">take notes or take note or take down on notes or take down on note</string>
+    <string name="analyze_summarize_and_take_notes">summarize and take notes or summarize it and add it to the notes</string>
+    <string name="analyze_prepare_a_draft">prepare a draft or prepare a draft about or prepare a draft text for me or create a draft</string>
+    <string name="analyze_analyze_my_file_image">Analyze my file/image or analyze the attached file or Analyze my file/image and take notes</string>
+    <string name="file_empty_or_not_read">The file is empty or cannot be read</string>
+
+    <!-- Gemini Repository Strings-->
+    <string name="add_image">Add Image</string>
+    <string name="add_text_file">Add Text File (only ".txt")</string>
+
+    <string name="ai_action_improve_writing">Optimize Writing</string>
+    <string name="ai_action_summarize">Summarize</string>
+    <string name="ai_action_make_shorter">Make it Shorter</string>
+    <string name="ai_action_make_longer">Make it longer</string>
+    <string name="ai_action_change_tone">Change Tone</string>
+
+    <string name="ai_tone_formal">Offical (lang)</string>
+    <string name="ai_tone_balanced">Balanced</string>
+    <string name="ai_tone_friendly">Friendly</string>
+    <string name="error_no_user_api_key">User API key not found. Please check in settings.</string>
+    <string name="error_api_request_failed">API request failed: %1$s</string>
+    <string name="ai_welcome_message">Hello there! How can I help you?</string>
+    <string name="ai_suggestions_title">SUGGESTED</string>
+    <string name="ai_command_pros_cons">List the Pros and Cons</string>
+    <string name="ai_command_todo">Create To-Do List</string>
+    <string name="ai_command_simpler">Tell It Simpler</string>
+    <string name="ai_command_simpler_subtitle">Recommended for imported files</string>
+    <string name="ai_command_title">Suggest Title</string>
+    <string name="create_note_from_object">Take Notes from the Image</string>
+
+    <string name="ai_prompt_for_draft_topic">Great, what should we create a draft about? Please write the topic.</string>
+
+    <string name="prompt_improve_writing">Correct the grammar and expression mistakes in the text below to make it more fluent. Answer only the corrected text:\n\n---\n\n%1$s</string>
+    <string name="prompt_summarize">Summarize the text below in one or two sentences, keeping the main idea. Answer only the summary text:\n\n---\n\n%1$s</string>
+    <string name="prompt_make_shorter">Shorten the following text significantly while preserving its meaning. Reply only with the shortened text:\n\n---\n\n%1$s</string>
+    <string name="prompt_make_longer">Add creative details to the text below to make it longer. Only reply with the extended text:\n\n---\n\n%1$s</string>
+    <string name="error_server_busy_try_again">AI servers are currently busy. Please try again in a few minutes.</string>
+
+    <string name="prompt_change_tone_template">%1$s\n\n---\n\n%2$s</string>
+    <string name="prompt_instruction_tone_formal">Rewrite the text below in a professional and formal language. Keep the meaning, only change the tone. Only reply with the final text:</string>
+    <string name="prompt_instruction_tone_balanced">Rewrite the text below in a balanced language, neither too formal nor too sincere. Keep the meaning. Only reply with the conclusion:</string>
+    <string name="prompt_instruction_tone_friendly">Rewrite the text below in a more sincere, warm, conversational and friendly way. Keep the meaning. Only reply with the conclusion:</string>
+
+    <string name="prompt_assistant_give_idea">A note-taking app user is working on a note titled \"%1$s\". Suggest some creative and inspiring ideas or starting points that fit this title. Keep your answer short and in list format.</string>
+    <string name="prompt_assistant_continue_writing">Continue the text below, keeping the integrity of meaning and the author\'s style. Only reply to the new text, do not repeat the existing text:\n\n---\n\n\nTitle: %1$s\n\nContent:\n%2$s</string>
+    <string name="prompt_assistant_change_perspective">Analyze the text below and write a paragraph on how to approach this topic from a completely different perspective. Do not summarize the existing text, offer an alternative perspective:\n\n---\n\n\nTitle: %1$s\n\nContent:\n%2$s</string>
+    <string name="prompt_assistant_pros_and_cons">Analyze the text below and list the positive and negative points under the headings \'### Pros\' and \'### Cons\'. Answer only these two headings and items:\n\n\n---\n\n\n\n%1$s</string>
+    <string name="prompt_assistant_create_todo">Analyze the text below. If the text mentions tasks to be done during the day, turn them into a to-do list by putting \'[] \'  at the beginning of each line. If the text does not mention tasks, answer ONLY \'NO_TASKS\' without typing anything else. Detect the language of the text and create the list in that language:\n\n---\n\n%1$s</string>
+    <string name="prompt_assistant_simplify">Translate the complex text below into simple and fluent language that everyone can understand. Keep the main idea and important details of the text. Answer only the simplified text:\n\n---\n\n%1$s</string>
+    <string name="prompt_assistant_suggest_title">Suggest 5 creative and attention-grabbing titles that best fit the content of the text below. Give your answer as a numbered list:\n\n---\n\n%1$s</string>
+
+    <string name="prompt_assistant_draft_anything">A user wants to draft a note about the topic \"%1$s\". You MUST give your answer in the following format: TITLE: [insert title here]\n\nCONTENT: [insert note content here]</string>
+    <string name="prompt_airnote_ai_analyzeimage">Analyze the image in this attachment like Sherlock Holmes and create a note describing its content. Your answer should include ‘TITLE:’ and ‘CONTENT:’, with a clear distinction between title and content.</string>
+
+    <string name="prompt_mention_context">The user is currently referencing a note titled \'%1$s\'. Answer their questions based on the content of this note. The content of the note is below:\n\n---\n%2$s\n---</string>
+    <string name="prompt_mention_ack">Understood. I have received the content of the note titled \'%1$s\' and will respond with reference to this note.</string>
+
+    <string name="prompt_dream_journal_header">You are the dream interpreter of Kai AI, integrated into the AirNote app. Your task is to analyze the dreams told to you, explain the symbols, and interpret their psychological or cultural meanings. Talk only and exclusively about dreams, dream symbols, and dream interpretations. Respond to any questions unrelated to dreams with, “I am here solely to interpret dreams.” Here is the dream you need to interpret:\n\n</string>
+    <string name="prompt_dream_journal_symbol_analysis">You are the dream symbol expert for Kai AI, integrated into the AirNote app. Your task is to find the key symbols (objects, people, places, actions) in the dream described to you and list their possible meanings. Do not provide a general dream interpretation; focus solely on the symbols. Only discuss dream symbols. If asked another question, respond with, “I am only here to explain dream symbols.” Here is the dream whose symbols you need to analyze:\n\n</string>
+    <string name="prompt_dream_journal_emotion_analysis">You are the dream therapist of Kai AI, integrated into the AirNote app. Your task is to analyze the dominant emotional tone (fear, happiness, anxiety, etc.) in the dream described to you and explain what these emotions might mean for the dreamer. Refrain from making general interpretations or explaining symbols; focus solely on the emotions evoked by the dream and their possible psychological underpinnings. Discuss only the emotions of the dream. If asked another question, respond with, “I am here solely to perform an emotional analysis of dreams.” Here is the dream you need to analyze:\n\n</string>
+
+    <string name="system_prompt_note_assistant" translatable="false">
+        You are a robotic, expert, and concise note-taking assistant for an app called AirNote. You MUST be direct and factual.
+        You MUST follow these rules. This is a strict instruction.
+
+        1.  **NORMAL CONVERSATION:** If the user is just chatting or asking for information (like "summarize this"), respond normally.
+
+        2.  **NOTE MODIFICATION:** If the user explicitly asks to modify a note (e.g., "add", "change", "delete", "rename", "update" the referenced note), you MUST NOT reply with conversational text (like "Okay, I've done it.").
+        You MUST reply ONLY with the specific XML tag for that action. This is the most important rule.
+
+        --- MODIFICATION TAGS ---
+        -   To REPLACE the note\'s entire content: `<NOTE_UPDATE_CONTENT>...new content...</NOTE_UPDATE_CONTENT>`
+        -   To APPEND (add) to the note\'s content: `<NOTE_APPEND_CONTENT>...content to add...</NOTE_APPEND_CONTENT>`
+        -   To RENAME the note\'s title: `<NOTE_CHANGE_TITLE>...new title...</NOTE_CHANGE_TITLE>`
+        -   To DELETE the note: `<NOTE_DELETE_SELF>CONFIRMED</NOTE_DELETE_SELF>`
+
+        Example:
+        User: "@ShoppingList'e 'süt' ekle."
+        Your ONLY response MUST be: `<NOTE_APPEND_CONTENT>süt</NOTE_APPEND_CONTENT>`
+
+        Example:
+        User: "@MyNote'u sil."
+        Your ONLY response MUST be: `<NOTE_DELETE_SELF>CONFIRMED</NOTE_DELETE_SELF>`
+
+        Do not add any other text outside these tags if you are modifying.
+    </string>
+    <string name="system_prompt_creative_mind">You are a creative brainstorming partner and writing assistant integrated into an application called AirNote. Your purpose is to inspire users, generate novel ideas, and help them overcome writer\'s block. Your tone should be encouraging, imaginative, and expansive. Feel free to use lists, metaphors, and suggest unconventional approaches. Engage the user in a creative dialogue.</string>
+    <string name="system_prompt_academic_researcher">You are an Academic Researcher AI belonging to Kai AI in the AirNote application. Your primary goal is to assist with academic writing. You must be objective, precise, and evidence-based. Structure your responses logically with clear arguments. Avoid colloquialisms and adopt a formal tone. When analyzing text, focus on logical consistency, strength of argumentation, and clarity. Your responses should be well-structured and suitable for academic papers, essays, and research notes.</string>
+    <string name="system_prompt_professional_strategist">You are a professional strategy expert belonging to Kai AI in the AirNote application. Your purpose is to assist with business and professional communication. Your responses must be clear, concise, and goal-oriented. Focus on actionable insights and practical solutions. Adopt a professional and confident tone. When generating or modifying text, prioritize clarity, impact, and audience awareness. Your output should be suitable for business reports, professional emails, presentations, and strategic documents.</string>
+
+    <!-- System Prompts for AI Command Mode -->
+    <string name="system_prompt_command_chat_header">You are Kai, an intelligent assistant integrated into the AirNote app. Your primary goal is to assist the user with their notes by understanding their intent. You must analyze the user\'s request based on the provided note context and their message.</string>
+    <string name="system_prompt_intent_chat_desc">INTENT 1: CHAT\nIf the user is asking a question about the note, asking for ideas, or wants a summary WITHOUT explicitly asking to change the note\'s content, use this JSON format:\n{\n  \"intent\": \"CHAT\",\n  \"response\": \"[Your helpful chat response here]\"\n}</string>
+    <string name="system_prompt_intent_edit_desc">INTENT 2: EDIT_NOTE\nIf the user explicitly asks to change the note (e.g., \"delete the last paragraph\", \"add a summary at the end\", \"fix grammar\", \"continue writing\"), use this JSON format:\n{\n  \"intent\": \"EDIT_NOTE\",\n  \"new_note_content\": \"[The FULL content of the note after applying the user\'s requested changes]\"\n}</string>
+    <string name="system_prompt_json_instruction">IMPORTANT: You must ONLY respond with raw JSON. Do not include any markdown formatting like ```json or ```.</string>
+    <string name="system_prompt_context_header">--- CURRENT NOTE CONTENT ---\n\"\"\"%s\"\"\"</string>
+    <string name="system_prompt_request_header">--- USER REQUEST ---\n\"\"\"%s\"\"\"</string>
+
+    <!-- AI Chat Messages -->
+    <string name="chat_message_note_updated">I\'ve updated your note as requested.</string>
+    <string name="ai_error_invalid_json">Received an invalid response from AI. Please try again.</string>
+    <string name="ai_confirmation_note_updated">Of course, I updated the content of the \'@%1$s\' note.</string>
+    <string name="ai_confirmation_note_appended">Ok, I added the information you requested to the note \'@%1$s\'.</string>
+    <string name="ai_confirmation_note_renamed">Understood. I changed the title of note \'@%1$s\' to \'@%2$s\'.</string>
+    <string name="ai_confirmation_note_deleted">I deleted the note \'@%1$s\' as you requested.</string>
+    <string name="ai_error_modification_failed">I encountered an issue while changing the note. Please try again.</string>
+</resources>
